@@ -58,6 +58,14 @@ repos:
         types: [go]
         pass_filenames: false
 
+      - id: go-test
+        name: go test
+        entry: go test ./...
+        language: system
+        types: [go]
+        pass_filenames: false
+
+
       - id: gofmt
         name: gofmt
         entry: gofmt -l -s .
